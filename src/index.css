@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* Tailwind v4: enable class-based dark mode (.dark on <html>). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---- Design tokens (Tailwind v4 @theme) ----
+   Values here are the LIGHT theme defaults (:root). The .dark block below
+   overrides the same custom properties, so every `bg-base`, `text-fg`,
+   `text-accent`, etc. utility re-themes at runtime. */
+@theme {
+  --color-base: #f5f6fb;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef0f7;
+  --color-border: #e1e4ef;
+  --color-muted: #5b6275;
+  --color-fg: #0c0e16;
+  --color-fg-soft: #353a4a;
+  --color-accent: #0e87a8;
+  --color-accent-2: #7c3aed;
+  --color-accent-3: #059669;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+/* ---- Dark theme overrides ----
+   `:root.dark` (0,2,0) intentionally outranks the `:root` @theme defaults
+   (0,1,0) so dark wins whenever the class is present, regardless of source
+   order in the compiled stylesheet. */
+:root.dark {
+  --color-base: #06060a;
+  --color-surface: #0c0c14;
+  --color-surface-2: #12121d;
+  --color-border: #1e1e2e;
+  --color-muted: #8b8ba7;
+  --color-fg: #e7e7f0;
+  --color-fg-soft: #d3d4e0;
+  --color-accent: #22d3ee;
+  --color-accent-2: #a78bfa;
+  --color-accent-3: #34d399;
+}
+
+/* Theme-aware helpers (not exposed as Tailwind utilities) */
+:root {
+  --grid-line: rgba(15, 23, 42, 0.05);
+  --scroll-thumb: #cbd0de;
+  --scroll-thumb-hover: #aab1c4;
+}
+:root.dark {
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --scroll-thumb: #25253a;
+  --scroll-thumb-hover: #34344f;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Ambient grid + glow background */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Gradient text helper */
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 9999px;
+  border: 2px solid var(--color-base);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.25);
+}
