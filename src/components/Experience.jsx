@@ -9,8 +9,8 @@ export default function Experience() {
       <SectionHeading
         index="03"
         kicker="Experience & Education"
-        title="Shipping enterprise software with AI in the loop"
-        subtitle="Enterprise full-stack delivery at HCLSoftware, alongside a B.Sc. at BITS Pilani — full-stack work paired with AI-assisted workflows."
+        title="Building across fintech and enterprise software"
+        subtitle="Full-stack banking application work on Capgemini’s TSYS account, following enterprise ITSM delivery at HCLSoftware."
       />
 
       <div className="relative">

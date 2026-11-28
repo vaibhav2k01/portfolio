@@ -8,9 +8,9 @@
 export const profile = {
   name: "Vaibhav Saini",
   role: "Full-Stack Developer",
-  tagline: "React · Next.js · NestJS · MongoDB · AI-driven development",
+  tagline: "React · Java · Spring Boot · TypeScript · Fintech",
   blurb:
-    "Full-Stack Developer with 4+ years building scalable, cloud-native applications. I ship secure, production-grade features for an enterprise ITSM platform at HCLSoftware — and increasingly lean on AI tools like Claude and GitHub Copilot to move faster without compromising on clean, maintainable code.",
+    "Full-Stack Developer with 5+ years of experience building enterprise applications across fintech and ITSM. At Capgemini, I contribute to the TSYS banking application across React and Java Spring Boot in a Gradle-based project. Previously, I delivered production features for HCLSoftware’s cloud-native ITSM platform.",
   location: "Noida, UP, India",
   email: "saini.vaibhav20@gmail.com",
   phone: "+91-6396886492",
@@ -21,20 +21,22 @@ export const profile = {
     email: "mailto:saini.vaibhav20@gmail.com",
   },
   stats: [
-    { label: "Experience", value: "4+ yrs" },
+    { label: "Experience", value: "5+ yrs" },
     { label: "Perf rating", value: "9.5+/10" },
-    { label: "Domain", value: "Cloud-Native ITSM" },
+    { label: "Domains", value: "Fintech · ITSM" },
   ],
 };
 
 export const about = {
   paragraphs: [
-    "I'm a Full-Stack Developer with 4+ years of experience building scalable, cloud-native applications using React, Next.js, Node.js, NestJS, TypeScript, and MongoDB. At HCLSoftware I'm a proven contributor to an enterprise ITSM platform, delivering secure, high-performance, production-grade features at scale.",
-    "My strengths span large-scale frontend migrations (React 15 → 18), end-to-end authentication redesign, API optimization, Redis caching, and real-time systems over WebSockets. I led the introduction of low-code/no-code UI builder capabilities that significantly accelerated feature development and customization.",
-    "I treat AI as a force multiplier — using Claude and GitHub Copilot to accelerate scaffolding, code generation, and code review, so I can spend more time on architecture and the hard problems. Consistently rated 9.5+/10 for ownership, problem-solving, and delivery excellence.",
+    "I build enterprise applications across fintech and ITSM. At Capgemini, I contribute to the TSYS banking application, working across React and Java Spring Boot in a Gradle-based project. Before that, I delivered features for HCLSoftware’s cloud-native ITSM platform.",
+    "My background includes React and TypeScript frontends, Java Spring Boot services, and Node.js/NestJS APIs. At HCLSoftware, I led a React 15-to-18 migration and contributed to authentication, API performance, Redis caching, real-time features, and a low-code UI builder.",
+    "I use tools such as Claude and GitHub Copilot to speed up development and code review while keeping maintainability in focus. At HCLSoftware, I earned consistent 9.5+/10 performance ratings for ownership, problem-solving, and delivery.",
   ],
   highlights: [
-    "Enterprise full-stack on a cloud-native ITSM platform",
+    "Fintech banking application development on the TSYS account",
+    "React + Java Spring Boot with Gradle",
+    "Enterprise full-stack delivery on a cloud-native ITSM platform",
     "React 15 → 18 migration at scale",
     "Secure auth: JWT rotation, refresh tokens, cookie flows",
     "Production NestJS APIs + Redis caching",
@@ -64,7 +66,7 @@ export const skillGroups = [
     title: "Backend & APIs",
     accent: "var(--color-accent-3)",
     icon: "terminal",
-    skills: ["Node.js", "NestJS", "Express", "Spring Boot", "REST", "GraphQL", "RSQL", "Microservices", "WebSockets"],
+    skills: ["Java", "Spring Boot", "Node.js", "NestJS", "Express", "REST", "GraphQL", "RSQL", "Microservices", "WebSockets"],
   },
   {
     id: "data",
@@ -85,7 +87,7 @@ export const skillGroups = [
     title: "Cloud, Tools & IoT",
     accent: "#fb923c",
     icon: "chip",
-    skills: ["Docker", "Git", "CI/CD", "AWS", "Postman", "ESP32 / ESP8266"],
+    skills: ["Gradle", "Docker", "Git", "CI/CD", "AWS", "Postman", "ESP32 / ESP8266"],
   },
 ];
 
@@ -93,13 +95,28 @@ export const skillGroups = [
 export const timeline = [
   {
     type: "work",
+    company: "Capgemini",
+    role: "Full-Stack Developer",
+    context: "TSYS Banking Account · Fintech",
+    period: "Jul 2026 – Present",
+    location: "India",
+    summary:
+      "Contributing to the TSYS banking application, working across a React frontend and Java Spring Boot services in a Gradle-based project.",
+    points: [
+      "Build and enhance application features across the React frontend and Java Spring Boot services.",
+      "Work in a Gradle-based development and build environment for banking software.",
+    ],
+    stack: ["React", "Java", "Spring Boot", "Gradle", "TypeScript", "Fintech", "Banking"],
+  },
+  {
+    type: "work",
     company: "HCLSoftware",
     role: "Full-Stack Developer",
     context: "Cloud-Native ITSM Platform",
-    period: "Nov 2021 – Present",
+    period: "Nov 2021 – Jun 2026",
     location: "Noida, India",
     summary:
-      "Delivering secure, high-performance features for an enterprise ITSM platform on a microservice-based, cloud-native architecture.",
+      "Delivered secure, high-performance features for an enterprise ITSM platform on a microservice-based, cloud-native architecture.",
     points: [
       "Led the full migration of the enterprise UI from React 15 to React 18 — upgrading architecture, removing deprecated APIs, and modernizing patterns.",
       "Rebuilt the complete authentication system with secure session handling, JWT rotation, refresh tokens, and cookie-based flows.",

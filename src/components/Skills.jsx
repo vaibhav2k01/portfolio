@@ -9,8 +9,8 @@ export default function Skills() {
       <SectionHeading
         index="02"
         kicker="Skills"
-        title="A toolkit spanning software, data & silicon"
-        subtitle="Grouped by where it lives in the stack — from enterprise frameworks to AI co-pilots and microcontrollers."
+        title="A toolkit across modern application stacks"
+        subtitle="From React interfaces and Java Spring Boot services to data platforms, cloud tooling, and AI-assisted development."
       />
 
       <div className="grid gap-5 sm:grid-cols-2">

@@ -121,9 +121,10 @@ export default function Hero() {
                 <span className="text-accent-3">"React"</span>,{" "}
                 <span className="text-accent-3">"Next.js"</span>,{" "}
                 <span className="text-accent-3">"TypeScript"</span>],{"\n"}  <span className="text-accent">backend</span>: [
-                <span className="text-accent-3">"NestJS"</span>,{" "}
-                <span className="text-accent-3">"Node"</span>,{" "}
-                <span className="text-accent-3">"GraphQL"</span>],{"\n"}  <span className="text-accent">data</span>: [
+                <span className="text-accent-3">"Java"</span>,{" "}
+                <span className="text-accent-3">"Spring Boot"</span>,{" "}
+                <span className="text-accent-3">"NestJS"</span>],{"\n"}  <span className="text-accent">build</span>: [
+                <span className="text-accent-3">"Gradle"</span>],{"\n"}  <span className="text-accent">data</span>: [
                 <span className="text-accent-3">"MongoDB"</span>,{" "}
                 <span className="text-accent-3">"Redis"</span>],{"\n"}  <span className="text-accent">ai</span>: [
                 <span className="text-accent-3">"Claude"</span>,{" "}
